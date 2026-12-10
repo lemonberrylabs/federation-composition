@@ -1,5 +1,10 @@
 # Federation Composition in Rust
 
+IMPORTANT: This repository is superseded by [`@graphql-hive/federation-composition-rs`](https://github.com/graphql-hive/federation-composition-rs).
+I've donated the code to them and they've taken it further and will continue to do so.
+
+# Original README
+
 Apollo Federation v1 and v2 schema composition in Rust. Given a set of subgraph schemas, it
 validates them and composes the supergraph schema.
 
